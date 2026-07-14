@@ -1,8 +1,16 @@
+# 核心依赖
 insightface>=0.7.3
-onnxruntime>=1.16.0
+onnxruntime-gpu>=1.16.0  # 如无 GPU，使用 onnxruntime
 opencv-python>=4.8.0
 numpy>=1.24.0
 
-# 若设备为 NVIDIA GPU 且已安装 CUDA/cuDNN，可将上面的 onnxruntime
-# 替换为 onnxruntime-gpu 以获得更快的推理速度：
-# onnxruntime-gpu>=1.16.0
+# 图像处理（EXIF 支持）
+Pillow>=10.0.0
+
+# 可选：性能优化
+# faiss-cpu>=1.7.4  # 如需更快的聚类，可启用 FAISS
+
+# 开发工具（可选）
+# pytest>=7.4.0  # 单元测试
+# black>=23.0.0  # 代码格式化
+# flake8>=6.1.0  # 代码检查
