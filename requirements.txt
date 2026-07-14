@@ -1,0 +1,8 @@
+insightface>=0.7.3
+onnxruntime>=1.16.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 若设备为 NVIDIA GPU 且已安装 CUDA/cuDNN，可将上面的 onnxruntime
+# 替换为 onnxruntime-gpu 以获得更快的推理速度：
+# onnxruntime-gpu>=1.16.0
